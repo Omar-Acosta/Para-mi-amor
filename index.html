@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Para el Amor de Mi Vida ❤️</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#ffd1ff);
+overflow-x:hidden;
+color:white;
+}
+
+/* Corazones flotando */
+
+.hearts{
+position:fixed;
+width:100%;
+height:100%;
+top:0;
+left:0;
+pointer-events:none;
+overflow:hidden;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:float 10s linear infinite;
+opacity:.7;
+}
+
+@keyframes float{
+0%{
+transform:translateY(100vh) rotate(0deg);
+opacity:0;
+}
+30%{
+opacity:1;
+}
+100%{
+transform:translateY(-120vh) rotate(360deg);
+opacity:0;
+}
+}
+
+/* Contenido */
+
+.container{
+max-width:1100px;
+margin:auto;
+padding:40px 20px;
+text-align:center;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:70px;
+margin-top:30px;
+text-shadow:3px 3px 15px rgba(0,0,0,.3);
+animation:latido 1.8s infinite;
+}
+
+@keyframes latido{
+50%{
+transform:scale(1.05);
+}
+}
+
+.sub{
+font-size:22px;
+margin-top:10px;
+}
+
+.card{
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(12px);
+padding:35px;
+border-radius:25px;
+margin-top:40px;
+box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+
+.card h2{
+font-family:'Dancing Script',cursive;
+font-size:45px;
+margin-bottom:20px;
+}
+
+.card p{
+font-size:20px;
+line-height:1.8;
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:40px;
+}
+
+.gallery img{
+width:100%;
+height:300px;
+object-fit:cover;
+border-radius:20px;
+transition:.4s;
+box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+button{
+margin-top:30px;
+padding:18px 35px;
+border:none;
+border-radius:50px;
+font-size:18px;
+cursor:pointer;
+background:#ff4f81;
+color:white;
+transition:.4s;
+}
+
+button:hover{
+background:#ff205f;
+transform:scale(1.08);
+}
+
+#mensaje{
+margin-top:25px;
+font-size:22px;
+display:none;
+animation:aparecer 1s;
+}
+
+@keyframes aparecer{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+footer{
+margin:60px 0 30px;
+font-size:18px;
+}
+
+.contador{
+font-size:25px;
+font-weight:bold;
+margin-top:15px;
+color:#fff8d6;
+}
+
+</style>
+
+
+
+</head>
+
+<body>
+
+<div class="hearts"></div>
+
+<div class="container">
+
+<h1>❤️ Para Ti, Mi Amor ❤️</h1>
+
+<p class="sub">
+Cada día contigo hace que mi vida sea mucho más bonita.
+</p>
+
+<div class="card">
+
+<h2>Una Cartita para el amor de mi vida</h2>
+
+<p>
+
+Mi amor...
+
+No existen palabras suficientes para agradecer que formes parte de mi vida.
+Desde que llegaste, todo tiene más color, más alegría y más sentido.
+
+Gracias por cada sonrisa que me regalas, por escucharme cuando lo necesito,
+por apoyarme incluso cuando dudo de mí mismo y por hacer que cada momento
+contigo sea un recuerdo que quiero guardar para siempre.
+
+No prometo ser perfecto, pero sí prometo elegirte cada día,
+cuidarte, respetarte y hacer todo lo posible para verte feliz.
+
+Eres una persona increíble y espero seguir creando miles de recuerdos contigo.
+
+Te amo muchísimo. ❤️
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h2>📸 Nuestros Recuerdos</h2>
+
+<div class="gallery">
+
+<img src="mi niña img1.jpeg" alt="">
+<img src="mi niña img2.jpeg" alt="">
+<img src="mi niña img3.jpeg" alt="">
+<img src="mi niña img 4.1.jpeg" alt="">
+<img src="mi niña img5.jpeg" alt="">
+<img src="mi niña img6.jpeg" alt="">
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>⏳ El tiempo que llevamos juntos</h2>
+
+<div class="contador" id="contador"></div>
+
+</div>
+
+<button onclick="mostrarMensaje()">
+Haz clic aquí ❤️
+</button>
+
+<div id="mensaje">
+
+🌹
+
+Quiero seguir escribiendo nuestra historia,
+seguir riendo contigo,
+abrazándote,
+acompañándote en tus días buenos y malos,
+y demostrarte cada día cuánto te amo.
+
+Eres mi lugar favorito., mi persona favorita, mi mundo, mi amor, mi niña, y muchas cosas más amorcito.
+
+❤️ Te Amo ❤️
+
+</div>
+
+<footer>
+
+❤️ Tu niño que te Ama, Omar ❤️
+
+</footer>
+
+</div>
+
+<script>
+
+// Cambia esta fecha por la de su aniversario
+
+const fechaInicio = new Date("2025-02-14");
+
+function actualizar(){
+
+const hoy = new Date();
+
+const diferencia = hoy - fechaInicio;
+
+const dias = Math.floor(diferencia/(1000*60*60*24));
+
+const horas = Math.floor((diferencia/(1000*60*60))%24);
+
+const minutos = Math.floor((diferencia/(1000*60))%60);
+
+document.getElementById("contador").innerHTML=
+dias+" días 💕 "+horas+" horas 💖 "+minutos+" minutos";
+
+}
+
+setInterval(actualizar,1000);
+
+actualizar();
+
+function mostrarMensaje(){
+
+document.getElementById("mensaje").style.display="block";
+
+}
+
+// Corazones
+
+const contenedor=document.querySelector(".hearts");
+
+setInterval(()=>{
+
+const corazon=document.createElement("div");
+
+corazon.className="heart";
+
+corazon.innerHTML="❤";
+
+corazon.style.left=Math.random()*100+"vw";
+
+corazon.style.animationDuration=(Math.random()*5+5)+"s";
+
+corazon.style.fontSize=(Math.random()*20+15)+"px";
+
+contenedor.appendChild(corazon);
+
+setTimeout(()=>{
+
+corazon.remove();
+
+},10000);
+
+},300);
+
+</script>
+
+</body>
+</html>
